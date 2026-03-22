@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Creative Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Three.js for 3D Graphics -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div class="noise"></div>
+
+    <!-- 3D Canvas Container -->
+    <div id="canvas-container" class="webgl-container"></div>
+
+    <nav>
+        <div class="logo">ASHISH_SHARMA</div>
+        <div class="menu-links">
+            <a href="#work" class="nav-link">Work</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="menu-toggle">MENU</div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            <section class="hero" id="home">
+                <div class="hero-content">
+                    <p class="hero-subtitle">HELLO, I AM</p>
+                    <h1 class="hero-title">
+                        <span class="overflow-hidden"><span class="hero-text-line">CREATIVE</span></span>
+                        <span class="overflow-hidden"><span class="hero-text-line">DEVELOPER</span></span>
+                    </h1>
+                    <div class="hero-bottom">
+                        <p class="hero-desc">Crafting digital experiences through code and design. Based in nowhere,
+                            available everywhere.</p>
+                        <div class="scroll-indicator">
+                            <div class="mouse"></div>
+                            <span>Scroll</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="marquee-section">
+                <div class="marquee">
+                    <div class="marquee-inner">
+                        <span>FRONTEND • BACKEND • WEBGL • CREATIVE CODING • UI/UX DESIGN • </span>
+                        <span>FRONTEND • BACKEND • WEBGL • CREATIVE CODING • UI/UX DESIGN • </span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="work" id="work">
+                <h2 class="section-title">SELECTED WORK</h2>
+                <div class="project-list">
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h3>Aura Cosmetics</h3>
+                            <p>E-commerce / WebGL</p>
+                        </div>
+                        <div class="project-year">2026</div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h3>Nexus Finance</h3>
+                            <p>Fintech / App Design</p>
+                        </div>
+                        <div class="project-year">2025</div>
+                    </div>
+                    <div class="project-item">
+                        <div class="project-info">
+                            <h3>Lumina Studio</h3>
+                            <p>Portfolio / Branding</p>
+                        </div>
+                        <div class="project-year">2024</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about" id="about">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2 class="section-title">ABOUT ME</h2>
+                        <p class="about-desc">
+                            I am a passionate creative developer bridging the gap between design and engineering. I
+                            specialize in building highly interactive, accessible, and performant web applications with
+                            a strong focus on typography and motion.
+                        </p>
+                        <a href="#contact" class="btn">Let's Talk</a>
+                    </div>
+                    <div class="about-image-placeholder">
+                        <div class="glitch-img"></div>
+                    </div>
+                </div>
+            </section>
+
+            <footer id="contact">
+                <div class="footer-content">
+                    <h2 class="footer-title">LET'S CREATE<br>TOGETHER</h2>
+                    <div class="footer-links">
+                        <a href="mailto:ashishsharma275201@gmail.com"
+                            class="footer-link">ashishsharma275201@gmail.com</a>
+                        <div class="socials">
+                            <a href="#" class="social-link">Twitter</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 ASHISH_SHARMA. All rights reserved.</p>
+                    <p>Designed and Built by ASHISH_SHARMA.</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
